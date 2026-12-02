@@ -1,0 +1,18 @@
+package main
+
+import (
+	"fmt"
+
+	"github.com/KylerWilson01/aoc-2026/day01"
+	"github.com/KylerWilson01/aoc-2026/day02"
+)
+
+func main() {
+	fmt.Println("Day 1:")
+	fmt.Println(day01.Solution("day01/test.txt"))
+	fmt.Println(day01.SolutionP2("day01/test.txt"))
+
+	fmt.Println("\nDay 2:")
+	fmt.Println(day02.Solution("day02/test.txt"))
+	fmt.Println(day02.SolutionP2("day02/test.txt"))
+}
