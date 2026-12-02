@@ -5,6 +5,7 @@ import (
 
 	"github.com/KylerWilson01/aoc-2026/day01"
 	"github.com/KylerWilson01/aoc-2026/day02"
+	"github.com/KylerWilson01/aoc-2026/day03"
 )
 
 func main() {
@@ -15,4 +16,8 @@ func main() {
 	fmt.Println("\nDay 2:")
 	fmt.Println(day02.Solution("day02/test.txt"))
 	fmt.Println(day02.SolutionP2("day02/test.txt"))
+
+	fmt.Println("\nDay 3:")
+	fmt.Println(day03.Solution("day03/test.txt"))
+	fmt.Println(day03.SolutionP2("day03/test.txt"))
 }
