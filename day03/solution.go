@@ -2,7 +2,6 @@ package day03
 
 import (
 	"slices"
-	"strings"
 
 	"github.com/KylerWilson01/aoc-2026/utils"
 )
